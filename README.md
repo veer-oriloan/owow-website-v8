@@ -29,6 +29,11 @@ npm run dev
 
 Then open http://localhost:3000. Built for desktop first; the phone layout works but is still to be polished.
 
+## Live preview
+
+https://veer-oriloan.github.io/owow-website-v8/ — rebuilt and redeployed by `.github/workflows/pages.yml` on every
+push to `main`.
+
 ## Static build
 
 ```bash
